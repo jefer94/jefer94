@@ -1,37 +1,41 @@
 # Jeferson De Freitas
 
-- **Email:** jdefreitaspinto@gmail.com  
-- **Phone:** +56951451665  
-- **Location:** Santiago, Chile
-- **LinkedIn:** [in/jefer94](https://www.linkedin.com/in/jefer94/)
-- **Medium:** [@jefer.dfp](https://medium.com/@jefer.dfp)
+**Software & Solutions Architect · Senior Software Engineer · Applied Research**
 
-## AI Solution Architect
+I design software systems and build the experiments that help me choose between alternatives. I have nine years of experience in software engineering, from application development to cloud infrastructure and technical leadership.
 
-[Capy.town](https://cms.capy.town)
+[Technical articles in Spanish](https://jefer.dev) · [LinkedIn](https://www.linkedin.com/in/jefer94/) · [Schedule a conversation](https://calendly.com/jefer-dev)
 
- - Designed a multi-domain architecture based on Domain-Driven Design (DDD), structuring the system into three bounded contexts (CMS, RAG, Capyschool), each composed of multiple services (frontend, backend, workers, BFF, DB), enabling decoupling and independent evolution.
- - Designed a DB-per-tenant architecture (Turso/LibSQL) with encrypted credential management and zero-downtime migrations, improving data isolation and query performance while ensuring compliance with SOC 2 and ISO standards.
- - Implemented a Specification-First model with validation gates in pull requests, enforcing mandatory architecture and business criteria approval prior to implementation, reducing technical debt and rework through a shift-left approach.
- - Implemented an AI-assisted versioned content pipeline and dynamic metadata system, reducing content generation time by 10x and lowering editorial team cognitive load, with a strong focus on observability and simplicity.
- - Designed the pricing system (plans + credits), aligning AI inference costs, payment processing fees (Stripe), and taxes, ensuring positive margins per transaction and scalability of the business model, with a focus on predictability.
- 
-## DevOps / Site Reliability Engineer
-[4Geeks Academy](https://4geeks.com)
+## Questions I’ve explored
 
- - Implemented an event-driven architecture (Celery, Cloud Run, Pub/Sub), decoupling time-intensive workloads, reducing latency by ~70% and increasing throughput by 5x, while improving system availability.
- - Designed a database auditing framework based on behavior-driven testing, detecting and correcting inconsistencies at runtime to prevent incidents and ensure system integrity and reliability.
- - Designed CI/CD pipelines with quality gates at commit and PR stages, integrating linters, auto-formatting, automated testing, and error/security validations to enforce quality standards across all releases.
+- **Does shipping less JavaScript make a page feel faster?** In one simulated mobile test, 98.36% less initial JavaScript improved Largest Contentful Paint by just 20 ms. [Compare the implementations](https://jefer.dev/blog/web-components-sin-react/)
+- **What happens when a sidecar fails?** I induced a failure in a local Kubernetes environment and compared the behavior and memory usage of two deployment options. [Sidecar vs. microservice](https://jefer.dev/blog/sidecar-vs-microservicio-kubernetes/)
+- **Who gets the last available spot?** I explored how concurrent requests can break a business rule even when the counter never goes negative. [Race conditions in PostgreSQL](https://jefer.dev/blog/condiciones-de-carrera-postgresql/)
 
-## Skills
+## Selected engineering work
 
-- **Languages** — Typescript · Python · Go · Bash
-- **AI** — RAG · MCP · LLM · Agents · Workflows · Langchain · AI SDK · Embedding Models · Semantic Search
-- **Infrastructure** — Cloudflare · Railway · Vercel · AWS · GCP · Terraform
-- **Databases** — Turso/LibSQL · PostgreSQL · Redis · BigQuery · Qdrant · Milvus
-- **Frameworks** — Hono · Django · FastAPI · Astro · React · Svelte · Next.js · Tailwind CSS · Shadcn/UI
+**Maxxa · Integrations and reliability**  
+I built a FastAPI and Amazon SQS integration layer to handle bursts of requests from AI agents. Maxxa adopted it as the foundation for new integrations. I also fixed an email event ingestion issue, reducing the share of unrecorded events from 62% to 0%.
 
-## 🎓 Education
+**Capy.town · Product and platform architecture**  
+I designed and built a multitenant headless CMS with multilingual, versioned content. I explored how to move from shared infrastructure to dedicated instances for individual customers.
 
-**Computer Engineering**  
-*Rómulo Gallegos National Experimental University (UNERG) | 2012 – 2017 | Venezuela*
+**4Geeks · Technical leadership and DevOps**  
+I guided engineering decisions through code reviews and migrated Celery’s message broker from Redis to RabbitMQ.
+
+## Code and tools
+
+[Benchmarks](https://github.com/jefer94/benchmarks) · [Celery Task Manager](https://github.com/breatheco-de/celery-task-manager-django-plugin) · [Linked Services](https://github.com/breatheco-de/linked-services-django-plugin)
+
+- **Architecture:** distributed systems, domain-driven design, hexagonal architecture, event-driven architecture
+- **Applied AI:** AI agents, MCP, RAG, LangChain, LangGraph
+- **Cloud and delivery:** AWS, Google Cloud, Kubernetes, Terraform, CI/CD, observability
+- **Development:** Rust, Go, Python, TypeScript, PostgreSQL
+
+## Work with me
+
+Based in Santiago, Chile. Open to remote and hybrid roles in Chile. My working language is Spanish.
+
+I also offer IT consulting, cloud management, cloud application development and custom software development.
+
+[Explore my services](https://www.linkedin.com/services/page/8a8a30349750027988/) · [Book a conversation](https://calendly.com/jefer-dev)
